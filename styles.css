@@ -227,13 +227,6 @@ body {
     opacity: 0.7;
 }
 
-.hero h1,
-.hero .subtitle,
-.hero .tagline,
-.social-icons a {
-    text-shadow: 0 1px 3px rgba(0,0,0,0.9), 0 0 12px rgba(0,0,0,0.8), 0 0 28px rgba(0,0,0,0.7);
-}
-
 /* Section Styles */
 section {
     padding: 6rem 2rem;
