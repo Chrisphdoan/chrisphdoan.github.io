@@ -479,3 +479,14 @@ body.dark-mode .sun-icon {
 .card .description a:hover {
     text-decoration: underline;
 }
+
+/* Show the whole hero picture on computers */
+@media (min-width: 1024px) {
+    .hero {
+        max-width: none;
+        margin-top: 86px;
+        min-height: 0;
+        aspect-ratio: 1400 / 668;
+        padding: 2rem;
+    }
+}
